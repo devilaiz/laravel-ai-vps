@@ -13,7 +13,7 @@
                 Ubuntu VPS • Nginx • PHP 8.5 • MySQL
             </span>
             <h1 class="text-3xl font-bold mt-3 bg-gradient-to-r from-indigo-400 to-cyan-400 bg-clip-text text-transparent">
-                AI Генератор Идей & Контента
+                AI Генератор Идей & Контента v 2.0
             </h1>
             <p class="text-slate-400 text-sm mt-1">Введи любую тему — нейросеть сгенерирует текст и сохранит в базу MySQL</p>
         </div>
